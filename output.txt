@@ -1,0 +1,79 @@
+Menu
+1. Equality demo
+2. Assignment demo
+3. Input/output demo using operator>> and operator<<
+4. Subtraction demo
+5. Addition demo
+6. Division demo
+0. Quit
+Enter choice: 1
+3/7 == 6/14 => 1
+3/7 == 5/9 => 0
+
+Menu
+1. Equality demo
+2. Assignment demo
+3. Input/output demo using operator>> and operator<<
+4. Subtraction demo
+5. Addition demo
+6. Division demo
+0. Quit
+Enter choice: 2
+After copy, copyFrac = 3/7
+
+Menu
+1. Equality demo
+2. Assignment demo
+3. Input/output demo using operator>> and operator<<
+4. Subtraction demo
+5. Addition demo
+6. Division demo
+0. Quit
+Enter choice: 3
+operator>> demo from hard-coded input 12/25 => 12/25
+
+Menu
+1. Equality demo
+2. Assignment demo
+3. Input/output demo using operator>> and operator<<
+4. Subtraction demo
+5. Addition demo
+6. Division demo
+0. Quit
+Enter choice: 4
+3/7 - 5/9 => 2/63
+3/7 - 1 => 2/7
+
+Menu
+1. Equality demo
+2. Assignment demo
+3. Input/output demo using operator>> and operator<<
+4. Subtraction demo
+5. Addition demo
+6. Division demo
+0. Quit
+Enter choice: 5
+fr(5/6) + fr(10/20) => 80/16
+5 + 3/7 => 38/7
+
+Menu
+1. Equality demo
+2. Assignment demo
+3. Input/output demo using operator>> and operator<<
+4. Subtraction demo
+5. Addition demo
+6. Division demo
+0. Quit
+Enter choice: 6
+3/7 / 5.78 => 30/42
+
+Menu
+1. Equality demo
+2. Assignment demo
+3. Input/output demo using operator>> and operator<<
+4. Subtraction demo
+5. Addition demo
+6. Division demo
+0. Quit
+Enter choice: 0
+Goodbye.
