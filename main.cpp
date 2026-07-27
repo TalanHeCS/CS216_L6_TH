@@ -3,7 +3,7 @@
 #include <sstream>
 using namespace std;
 
-// Fraction class - stores a fraction as numerator/denominator
+// fraction class - stores a fraction as numerator/denominator
 class Fraction {
 private:
     int numerator;
@@ -95,7 +95,7 @@ public:
 
 // prints out the menu options for the user
 void showMenu() {
-    cout << "\n===== FRACTION DEMO MENU =====\n";
+    cout << "\nMenu\n";
     cout << "1. Equality demo\n";
     cout << "2. Assignment demo\n";
     cout << "3. Input/output demo using operator>> and operator<<\n";
